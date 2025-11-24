@@ -1,0 +1,8 @@
+[00:00:20.889] Server  LOG      ✓ Ready in 15.8s
+[00:01:58.569] Server  LOG      ○ Compiling / ...
+[00:02:13.312] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:45.104] Server  LOG      ✓ Compiled in 174ms
+[00:11:29.519] Server  LOG      ✓ Compiled in 114ms
+[00:13:32.032] Server  LOG      ✓ Compiled in 490ms
+[00:13:33.413] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:41.207] Server  LOG      ✓ Compiled in 33ms
